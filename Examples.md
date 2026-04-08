@@ -13,6 +13,28 @@ The point is that it does **not** let incorrect meaning enter the system silentl
 
 ---
 
+## Semantic Drift (Critical Example)
+
+Input A:
+"The tenant must vacate within 30 days."
+
+Input B:
+"The tenant must vacate within one month."
+
+→ NOT equivalent
+
+Why this matters
+These statements appear interchangeable but are not.
+
+Impact if wrong
+"30 days" and "one calendar month" can produce different legal deadlines, especially across months of different lengths.
+
+Without ChatPDM
+A system may treat these as equivalent and enforce an incorrect deadline.
+
+With ChatPDM
+The difference is detected and not silently accepted.
+
 ## Exact Match
 
 GET /api/v1/concepts/resolve?q=authority
